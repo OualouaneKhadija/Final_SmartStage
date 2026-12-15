@@ -1,0 +1,32 @@
+/* Polices : Bricolage Grotesque (titres) et Figtree (texte) */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* Thème SmartStage : bleu Majorelle + touche safran */
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+
+  --color-majorelle: #3d44c9;
+  --color-majorelle-fonce: #2b31a0;
+  --color-majorelle-clair: #ecedfb;
+  --color-safran: #f2b33d;
+  --color-encre: #1b1e2b;
+  --color-gris: #5b6175;
+  --color-ligne: #dde1ec;
+  --color-fond: #f6f7fb;
+}
+
+/* Animation d'ouverture du panneau de détail (désactivée si l'utilisateur la refuse) */
+.panneau {
+  animation: glisser 0.25s ease-out;
+}
+
+@keyframes glisser {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panneau { animation: none; }
+}
